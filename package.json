@@ -18,8 +18,8 @@
     "express",
     "drizzle"
   ],
-  "author": "",
-  "license": "ISC",
+  "author": "a1chem",
+  "license": "MIT",
   "dependencies": {
     "@epic-web/remember": "^1.1.0",
     "bcrypt": "^5.1.1",
